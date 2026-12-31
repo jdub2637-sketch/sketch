@@ -891,7 +891,7 @@ p:last-child {
 .ssamchelin-steps .step-idx {
   font-weight: 800;
   font-size: 15px;
-  color: var(--red);
+  color: var(--green);
 }
 
 .ssamchelin-steps li:nth-child(2) .step-idx {
